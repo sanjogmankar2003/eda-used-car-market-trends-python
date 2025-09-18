@@ -1,0 +1,593 @@
+Car_name,Car_company,Car_year,Car_price,Car_city,Car_location,Car_owner,fuel_type
+Tata Nexon Fearless Plus S Dark Edition DCA - Sunroof • petrol • 2024,Tata,2024,1450000,Erode,Tamil Nadu,Second Owner,petrol
+Maruti Suzuki S-Cross Zeta,Maruti,2020,575000,New Delhi,Delhi,Single Owner,Not specified
+Mercedes-Benz E-Class Py01bs 3027,Mercedes,2012,800000,Bangalore,Karnataka,Single Owner,Not specified
+Skoda Laura Ambinate 2.0 mt,Skoda,2011,270000,Jammu,Jammu & Kashmir,Single Owner,Not specified
+Volkswagen Vento Petrol Highline,Volkswagen,2013,500000,Bangalore,Karnataka,Single Owner,petrol
+Toyota Cresta 2.8 G auto,Toyota,2017,1830000,Ernakulam,Kerala,Single Owner,Not specified
+Kia Seltos Gtx plus,Kia,2022,1400000,"Marredpally, Hyderabad",Telangana,Single Owner,Not specified
+Renault Duster RXL DCI,Renault,2015,350000,Gautam Buddha Nagar,Uttar Pradesh,Second Owner,Not specified
+Ford Ecosport titanium+,Ford,2016,505000,Bangalore,Karnataka,Single Owner,Not specified
+Mahindra XUV700 Ax7 dsl diesel automatic,Mahindra,2024,2500000,Navi Mumbai,Maharashtra,Single Owner,diesel
+Hyundai i20 Megna,Hyundai,2015,150000,"Greater Noida, Gautam Buddha Nagar",Uttar Pradesh,Single Owner,Not specified
+MG Astor Smart black storm,MG,2023,1050000,Aligarh,Uttar Pradesh,Second Owner,Not specified
+Maruti Suzuki Swift vxi,Maruti,2011,350000,Davangere,Karnataka,Single Owner,Not specified
+Hyundai i10 Grand i10 sportz vtvt,Hyundai,2018,480000,"Gundla Pochampalli, Medchal-Malkajgiri",Telangana,Single Owner,Not specified
+Hyundai Creta 1.5 SX executive  petrol,Hyundai,2021,1150000,"Medininagar, Palamu",Jharkhand,Second Owner,petrol
+Mahindra KUV100 K8 mFalcon G80,Mahindra,2016,280000,Chennai,Tamil Nadu,Single Owner,Not specified
+BMW 5-Series Diesel 520d luxury line,BMW,2017,4500000,Chennai,Tamil Nadu,Single Owner,diesel
+Maruti Suzuki Vitara Brezza Brezza Face lift,Maruti,2023,1150000,Pendurthi,Vi,Single Owner,Not specified
+Hyundai Alcazar Alcazar 1.5 Diesel AT Platinum (O) 6 S,Hyundai,2021,1800000,Bangalore,Karnataka,Second Owner,diesel
+Hyundai Aura 1.2 AMT kappa SX plus,Hyundai,2020,630000,Kallakurichi,Tamil Nadu,Single Owner,Not specified
+Honda City Zx,Honda,2018,800000,Patna,Bihar,Single Owner,Not specified
+Maruti Suzuki  Breeza ZXIPLUS DOUL TONE,Maruti,2024,1400000,Pimpri-Chinchwad,Maharashtra,Single Owner,Not specified
+Tata Safari Accomplished Plus Dual Tone AT 7 STR,Tata,2024,2500000,Hyderabad,Telangana,Single Owner,Not specified
+Skoda Kushaq Ambition,Skoda,2022,900000,Ahmedabad,Gujarat,Second Owner,Not specified
+Renault Duster rxz 110 ps,Renault,2013,315000,Bangalore,Karnataka,Single Owner,Not specified
+Mahindra Xylo H BV 16,Mahindra,2019,715000,"Kulithalai, Karur",Tamil Nadu,Single Owner,Not specified
+Volkswagen Vento Treadline,Volkswagen,2011,255000,"Bardoli, Surat",Gujarat,Single Owner,Not specified
+Chevrolet Beat LT,Chevrolet,2013,80000,Noida,Uttar Pradesh,Second Owner,Not specified
+Volkswagen Taigun GT Plus 1.5L TSI,Volkswagen,2022,1800000,"Vadakara, Kozhikode",Kerala,Single Owner,Not specified
+Ford Ecosport 1.5Titanium SE,Ford,2021,600000,Jammu,Jammu & Kashmir,Second Owner,Not specified
+Ford Figo EXI,Ford,2011,170000,Navi Mumbai,Maharashtra,Single Owner,Not specified
+Maruti Suzuki Alto K10 VXI,Maruti,2017,230000,Navi Mumbai,Maharashtra,Second Owner,Not specified
+Maruti Suzuki Wagon R H3 tour,Maruti,2023,500000,Mumbai,Maharashtra,Single Owner,Not specified
+"Maruti Suzuki SX4 2011, ZXI - Petrol",Maruti,2011,160000,Ghaziabad,Uttar Pradesh,Single Owner,petrol
+Honda City V,Honda,2022,725000,Ahmedabad,Gujarat,Single Owner,Not specified
+Volkswagen Polo,Volkswagen,2012,275000,Jammu,Jammu & Kashmir,Single Owner,Not specified
+Maruti Suzuki Dzire Vxi Petrol Manual,Maruti,2020,630000,"Huzur, Bhopal",Madhya Pradesh,Single Owner,petrol
+Maruti Suzuki Wagon R,Maruti,2014,180000,Gurgaon,Haryana,Single Owner,Not specified
+Mahindra Verito Vibe d2,Mahindra,2014,80000,"Kharar, Mohali",Punjab,Single Owner,Not specified
+Maruti Suzuki Eeco Cng,Maruti,2025,750000,Jabalpur,Madhya Pradesh,Single Owner,Not specified
+Tata Punch Pure,Tata,2022,500000,"Bahadurgarh, Jhajjar",Haryana,Single Owner,Not specified
+Renault Kwid climber rxt,Renault,2019,375000,Hyderabad,Telangana,Single Owner,Not specified
+Tata  ACE GOLD P CX CAB CHASSIS,Tata,2023,490000,Pipar City,Jodhpur,Single Owner,Not specified
+Chevrolet Sail UVA,Chevrolet,2013,175000,Pune,Maharashtra,Single Owner,Not specified
+Toyota Urban Cruiser Premium AT,Toyota,2021,850000,Navi Mumbai,Maharashtra,Single Owner,Not specified
+Maruti Suzuki Dzire ZDI,Maruti,2015,450000,"Pocharam, Medchal-Malkajgiri",Telangana,Single Owner,Not specified
+Honda City CVT-Zx,Honda,2017,650000,Noida,Uttar Pradesh,Single Owner,Not specified
+Hyundai i10 Sportz AT 1.2 Kappa2,Hyundai,2011,275000,Bangalore,Karnataka,Second Owner,Not specified
+Hyundai i10 Sportz 1.2,Hyundai,2015,275000,Nagpur,Maharashtra,Single Owner,Not specified
+Honda Amaze Manual,Honda,2018,525000,Ahmedabad,Gujarat,Single Owner,Not specified
+Hyundai Elite i20 Sportz,Hyundai,2015,350000,"Sadhaura, Yamunanagar",Haryana,Second Owner,Not specified
+Hyundai i20 Sportz,Hyundai,2012,210000,"Dombivli, Thane",Maharashtra,Second Owner,Not specified
+Mahindra Bolero Bolero Neo N 10,Mahindra,2021,900000,Akola,Maharashtra,Single Owner,Not specified
+Ford Figo DIESEL 2013,Ford,2013,195551,Patna,Bihar,Single Owner,diesel
+Chevrolet Spark,Chevrolet,2011,95000,Medchal,Telangana,Single Owner,Not specified
+Hyundai Santro,Hyundai,2010,110000,Cooch Behar,West Bengal,Second Owner,Not specified
+Hyundai Venue S(O) Turbo MT,Hyundai,2024,980000,Guwahati,Assam,Single Owner,Not specified
+Volkswagen Polo Highline 1.2 Petrol,Volkswagen,2011,400000,Bangalore,Karnataka,Single Owner,petrol
+Tata  Punch EV,Tata,2024,1200000,Behror,Alwar,Single Owner,Not specified
+Maruti Suzuki Wagon R Lxi,Maruti,2005,80000,"Jayanagar, Bangalore",Karnataka,Second Owner,Not specified
+Jeep Compass Limited,Jeep,2023,2650000,Jabalpur,Madhya Pradesh,Single Owner,Not specified
+Maruti Suzuki Dzire Tour,Maruti,2016,250000,"Secunderabad, Hyderabad",Telangana,Single Owner,Not specified
+Mahindra XUV 500 W6,Mahindra,2016,650000,Jammu,Jammu & Kashmir,Single Owner,Not specified
+Ford Ecosport Trend plus TDCI,Ford,2018,700000,"Electronic City, Bangalore",Karnataka,Single Owner,Not specified
+Honda City Zx,Honda,2007,115000,"Karad, Satara",Maharashtra,Single Owner,Not specified
+Ford Ecosport Titanium sports,Ford,2019,800000,Saharanpur,Uttar Pradesh,Second Owner,Not specified
+Maruti Suzuki XL6 Alpha,Maruti,2022,1100000,Subarnapur,Odisha,Second Owner,Not specified
+Mahindra XUV 500 W8,Mahindra,2014,600000,"Secunderabad, Hyderabad",Telangana,Single Owner,Not specified
+Maruti Suzuki Baleno Alpha Automatic,Maruti,2022,775000,"Model Town, North Delhi",Delhi,Single Owner,Not specified
+Hyundai Creta Auto 2.6 SX,Hyundai,2019,900000,Gurgaon,Haryana,Single Owner,Not specified
+Mahindra Scorpio Scorpio n z8 select diesel,Mahindra,2024,1930000,Greater Noida,Uttar Pradesh,Single Owner,diesel
+Hyundai i10 Top model,Hyundai,2013,230000,Lucknow,Uttar Pradesh,Single Owner,Not specified
+Maruti Suzuki Celerio Vxi CNG,Maruti,2018,380000,"Santacruz, Mumbai",Maharashtra,Single Owner,Not specified
+Toyota Innova Crysta g,Toyota,2017,1500000,Hyderabad,Telangana,Single Owner,Not specified
+Ford Escort Titanium diesel,Ford,2016,635000,"Koothuparamba, Kannur",Kerala,Single Owner,diesel
+Mahindra XUV 500 W10,Mahindra,2017,800000,Muzaffarnagar,Uttar Pradesh,Second Owner,Not specified
+Mercedes-Benz GL-Class Amg kit,Mercedes,2013,2600000,Hyderabad,Telangana,Second Owner,Not specified
+Toyota Glanza G,Toyota,2023,775000,"Modinagar, Ghaziabad",Uttar Pradesh,Single Owner,Not specified
+Datsun Go Yes,Datsun,2015,140000,Surat,Gujarat,Single Owner,Not specified
+Skoda Superb L&K 130/6AG 2.0 TDI CR,Skoda,2017,1400000,"Borivali, Mumbai",Maharashtra,Single Owner,Not specified
+BMW 3-Series 320d,BMW,2012,950000,Trivandrum,Kerala,Single Owner,Not specified
+Ford Ecosport Titanium S,Ford,2019,950000,Jabalpur,Madhya Pradesh,Second Owner,Not specified
+MG Astor Sprint 1.5 MT (lvory),MG,2024,940000,Bellary,Karnataka,Single Owner,Not specified
+Kia Sonet HTK 1.2 5 MT,Kia,2024,830000,"Lehragaga, Sangrur",Punjab,Single Owner,Not specified
+Skoda Rapid Ambition AT with alloy,Skoda,2014,500000,Bangalore,Karnataka,Single Owner,Not specified
+Hyundai Eon Delite plus,Hyundai,2014,250000,"Athirampuzha, Kottayam",Kerala,Single Owner,Not specified
+Nissan Kicks XV,Nissan,2020,700000,Bangalore,Karnataka,Single Owner,Not specified
+Maruti Suzuki Grand Vitara Sigma,Maruti,2024,970000,Gurgaon,Haryana,Single Owner,Not specified
+Maruti Suzuki Dzire Swift Dzire Diesel,Maruti,2017,390000,Bangalore,Karnataka,Single Owner,diesel
+Skoda Octavia L&K,Skoda,2021,1800000,"Jayanagar, Bangalore",Karnataka,Single Owner,Not specified
+Maruti Suzuki Celerio ZXI (O) AMT,Maruti,2016,350000,Chennai,Tamil Nadu,Single Owner,Not specified
+Tata Tiago Xt o,Tata,2019,450000,Coimbatore,Tamil Nadu,Single Owner,Not specified
+Hyundai Xcent SX,Hyundai,2018,300000,"Salur, Vizianagaram",Andhra Pradesh,Single Owner,Not specified
+Toyota Fortuner Manual 4 wheel drive,Toyota,2011,1475000,Pune,Maharashtra,Single Owner,Not specified
+Mitsubishi Pajero Sports 4x4,Mitsubishi,2012,400000,Faridabad,Haryana,Single Owner,Not specified
+Hyundai i10 Grand I10 Nios,Hyundai,2022,650000,"Mohanlalganj, Lucknow",Uttar Pradesh,Single Owner,Not specified
+Maruti Suzuki SX4 VXI,Maruti,2013,350000,Pune,Maharashtra,Second Owner,Not specified
+Mahindra XUV 500 W7,Mahindra,2018,120000,Namakkal,Tamil Nadu,Single Owner,Not specified
+Chevrolet Enjoy LT,Chevrolet,2014,365000,"Kumbakonam, Thanjavur",Tamil Nadu,Single Owner,Not specified
+Hyundai Creta Sx,Hyundai,2023,1450000,"Hebbal, Bangalore",Karnataka,Single Owner,Not specified
+Jeep Compass Limited Plus,Jeep,2020,1900000,Trivandrum,Kerala,Single Owner,Not specified
+Land Rover Discovery Sports HSE,Land,2018,2400000,Preet Vihar,Ea,Single Owner,Not specified
+Toyota Innova Gx,Toyota,2020,1450000,Hyderabad,Telangana,Single Owner,Not specified
+Honda City Vex (o) mt black,Honda,2016,700000,Belgaum,Karnataka,Single Owner,Not specified
+Mahindra TUV300 T8,Mahindra,2016,550000,Kodungallur,Thri,Single Owner,Not specified
+Tata Nexon Creative plus,Tata,2023,1200000,Bangalore,Karnataka,Single Owner,Not specified
+Tata Safari XZA +,Tata,2022,1900000,Thane,Maharashtra,Single Owner,Not specified
+Hyundai i10 Sports,Hyundai,2015,330000,Belthangady,Dak,Single Owner,Not specified
+Tata Punch Pure,Tata,2023,580000,Bahraich,Uttar Pradesh,Second Owner,Not specified
+MG Windsor EV Essence pro,MG,2025,1700000,"Tirumalagiri, Hyderabad",Telangana,Single Owner,Not specified
+Renault Kiger Petrol,Renault,2024,600000,"Mehrauli, South Delhi",Delhi,Single Owner,petrol
+Mercedes-Benz C-Class W203 200KAT,Mercedes,2007,315000,Mumbai,Maharashtra,Single Owner,Not specified
+Mercedes-Benz CLS-Class CLA 200,Mercedes,2017,1800000,"Goregaon, Mumbai",Maharashtra,Single Owner,Not specified
+Mercedes-Benz GLA 200,Mercedes,2017,1500000,Noida,Uttar Pradesh,Single Owner,Not specified
+Skoda Rapid deisel,Skoda,2014,450000,Patan,Gujarat,Single Owner,Not specified
+Honda City 1.5 lt VTEC,Honda,2016,425000,"Siliguri, Darjeeling",West Bengal,Single Owner,Not specified
+Maruti Suzuki Ciaz Zxi new M,Maruti,2016,500000,"Pala, Kottayam",Kerala,Single Owner,Not specified
+Mahindra XUV 500 W8,Mahindra,2015,425000,Gandhinagar,Gujarat,Second Owner,Not specified
+Tata Nexon XZ+,Tata,2018,651000,Panaji,Goa,Second Owner,Not specified
+Maruti Suzuki Celerio ZXI+AGS,Maruti,2023,600000,"Kochi, Ernakulam",Kerala,Single Owner,Not specified
+Nissan Kicks XV Premium (O) D,Nissan,2019,740000,Chengalpattu,Tamil Nadu,Second Owner,Not specified
+Tata Safari Safari Accomplished + 6S Dark (AT),Tata,2024,2300000,Gurgaon,Haryana,Single Owner,Not specified
+Tata Altroz XT,Tata,2023,635000,Ghaziabad,Uttar Pradesh,Single Owner,Not specified
+Maruti Suzuki Baleno Zeta,Maruti,2022,720000,"Nurpur, Kangra",Himachal Pradesh,Single Owner,Not specified
+Hyundai Eon plus,Hyundai,2014,200000,"Maraimalai Nagar, Chengalpattu",Tamil Nadu,Single Owner,Not specified
+Honda Jazz Sv,Honda,2017,475000,Tiruchirappalli,Tamil Nadu,Single Owner,Not specified
+Renault Duster Petrol RXE,Renault,2014,500000,"Aluva, Ernakulam",Kerala,Second Owner,petrol
+BMW 5-Series,BMW,2013,400000,Ahmedabad,Gujarat,Second Owner,Not specified
+Honda Civic Ivetec vat,Honda,2009,360000,Bangalore,Karnataka,Single Owner,Not specified
+MG Gloster 7 SEATER,MG,2022,2800000,"Delhi Cantonment, New Delhi",Delhi,Single Owner,Not specified
+Honda Amaze S(O) MT (I-VTEC),Honda,2017,390000,Una,Himachal Pradesh,Single Owner,Not specified
+Hyundai Creta SX ( O ),Hyundai,2024,1650000,"Noida, Gautam Buddha Nagar",Uttar Pradesh,Single Owner,Not specified
+Hyundai i10 Grandi10,Hyundai,2018,350000,"Whitefield, Bangalore",Karnataka,Single Owner,Not specified
+Tata Nexon XZ Plus O Dark Edition,Tata,2021,1115000,Bangalore,Karnataka,Single Owner,Not specified
+Maruti Suzuki Baleno Delta petrol,Maruti,2018,500000,Hyderabad,Telangana,Second Owner,petrol
+Mahindra Scorpio SLX,Mahindra,2011,600000,"Velachery, Chennai",Tamil Nadu,Single Owner,Not specified
+Maruti Suzuki Swift Vxi,Maruti,2005,189000,Bangalore,Karnataka,Single Owner,Not specified
+Tata Altroz XZ+ iTurbo,Tata,2021,640000,"Manjeri, Malappuram",Kerala,Second Owner,Not specified
+Citroen E-C3 Commercial,Citroen,2024,1300000,Bangalore,Karnataka,Single Owner,Not specified
+Hyundai Eon Era+,Hyundai,2013,111111,Agra,Uttar Pradesh,Single Owner,Not specified
+Ford Fiesta Classic Diesel,Ford,2011,175000,Trivandrum,Kerala,Single Owner,diesel
+Renault Kiger RXT (O),Renault,2021,600000,Kanpur Nagar,Uttar Pradesh,Second Owner,Not specified
+Skoda Superb 1.8 TSI Elegance Petrol Manual,Skoda,2015,520000,Pune,Maharashtra,Single Owner,petrol
+Skoda Kylaq Signature plus AT,Skoda,2025,1480000,"Sholinganallur, Chennai",Tamil Nadu,Second Owner,Not specified
+Toyota Cresta 2.8ZX 7STR Automitic,Toyota,2016,1695000,"Jayanagar, Bangalore",Karnataka,Single Owner,Not specified
+Tata Tiago XLZ,Tata,2019,310000,Yamunanagar,Haryana,Second Owner,Not specified
+Ford Endeavour 3.2 Titanium,Ford,2018,2200000,Mumbai,Maharashtra,Single Owner,Not specified
+Toyota Etios Gsp,Toyota,2011,150000,Kanpur Nagar,Uttar Pradesh,Single Owner,Not specified
+Maruti Suzuki Ertiga Petrol hybrid,Maruti,2024,1185000,Muzaffarpur,Bihar,Single Owner,petrol
+Kia Seltos HTK 1.5+,Kia,2019,1000000,"Yelahanka, Bangalore",Karnataka,Single Owner,Not specified
+Maruti Suzuki XL6 Zeta+,Maruti,2024,1100000,"Falakata, Alipurduar",West Bengal,Single Owner,Not specified
+Maruti Suzuki Wagon R Maruti WagonR LXI Petrol 2014,Maruti,2014,260000,Ghaziabad,Uttar Pradesh,Single Owner,petrol
+Honda City Petrol top model Automatic,Honda,2023,1500000,Surat,Gujarat,Single Owner,petrol
+Hyundai Eon Magna,Hyundai,2014,190000,"Koramangala, Bangalore",Karnataka,Single Owner,Not specified
+Maruti Suzuki Swift Vdi,Maruti,2017,400000,Bareilly,Uttar Pradesh,Single Owner,Not specified
+Renault Kwid RXT1.2,Renault,2019,390000,"Electronic City, Bangalore",Karnataka,Second Owner,Not specified
+Hyundai i20 Sportz ivt,Hyundai,2024,1025000,Tiruvarur,Tamil Nadu,Single Owner,Not specified
+Kia Seltos HTX PLUS DUAL TONE,Kia,2023,1500000,"Athagad, Cuttack",Odisha,Single Owner,Not specified
+Hyundai Creta 1.6 CRDi SX O,Hyundai,2015,645000,"Whitefield, Bangalore",Karnataka,Second Owner,Not specified
+Mahindra XUV700 AX7,Mahindra,2023,1950000,Coimbatore,Tamil Nadu,Second Owner,Not specified
+Toyota Corolla Altis 1.8 G automatic,Toyota,2012,345000,"Badkhal, Faridabad",Haryana,Second Owner,Not specified
+Honda City V,Honda,2019,920000,Dharmapuri,Tamil Nadu,Single Owner,Not specified
+Tata  Nexon xm sunroof petrol 2020,Tata,2020,380000,"Varca, South Goa",Goa,Second Owner,petrol
+Mahindra Renault Logan Glx1.4,Mahindra,2008,125000,Nagpur,Maharashtra,Single Owner,Not specified
+Maruti Suzuki Ciaz Alpha 1.5 mt,Maruti,2020,770000,"Electronic City, Bangalore",Karnataka,Single Owner,Not specified
+Mahindra Bolero Bs6 O,Mahindra,2021,800000,Bettiah,Ea,Second Owner,Not specified
+Tata Altroz Xm 1.2 RTN BS6 BS,Tata,2021,520000,"Ameerpet, Hyderabad",Telangana,Single Owner,Not specified
+Mahindra TUV300 T6,Mahindra,2016,500000,"Electronic City, Bangalore",Karnataka,Single Owner,Not specified
+Maruti Suzuki Estilo 2007,Maruti,2007,80000,Kunnamkulam,Thri,Single Owner,Not specified
+Tata Harrier XT WITH SUN ROOF DARK EDITION,Tata,2022,1450000,Hazaribag,Jharkhand,Second Owner,Not specified
+Hyundai Xcent Sx,Hyundai,2018,415000,Chhindwara,Madhya Pradesh,Single Owner,Not specified
+Tata Punch Accomplished AMT,Tata,2023,690000,Mumbai,Maharashtra,Second Owner,Not specified
+Honda City 1.5s,Honda,2012,2500000,Lucknow,Uttar Pradesh,Second Owner,Not specified
+Renault Duster Rxz,Renault,2020,600000,Bellary,Karnataka,Single Owner,Not specified
+Skoda Kushaq Mantikarlo,Skoda,2024,1800000,Mayiladuthurai,Tamil Nadu,Single Owner,Not specified
+Renault Kwid RXL 1.0,Renault,2016,250000,New Delhi,Delhi,Single Owner,Not specified
+Tata Nexon EV XZ+Lux,Tata,2020,850000,"Aluva, Ernakulam",Kerala,Single Owner,Not specified
+Kia Carens Prestige 1.5 Diesel iMT,Kia,2023,1350000,Chennai,Tamil Nadu,Single Owner,diesel
+Honda City Automatic,Honda,2017,550000,Shahbad,Kuruk,Single Owner,Not specified
+Tata Safari Safari6sABS6P2DACC+Dk,Tata,2024,2600000,Punjabi Bagh,West Bengal,Second Owner,Not specified
+Maruti Suzuki Grand Vitara Alpha All Grip,Maruti,2022,1550000,Jabalpur,Madhya Pradesh,Single Owner,Not specified
+Honda City Vx cvt petrol,Honda,2017,500000,Noida,Uttar Pradesh,Single Owner,petrol
+Maruti Suzuki Dzire 2020,Maruti,2020,700000,Tumkur,Karnataka,Second Owner,Not specified
+Tata Tigor EV XZ plus,Tata,2022,750000,"Mira-Bhayandar, Thane",Maharashtra,Single Owner,Not specified
+Kia Sonet HTX 1.0 Turbo IMT,Kia,2023,925000,New Delhi,Delhi,Second Owner,Not specified
+Tata Tigor XM,Tata,2019,410000,"Malad, Mumbai",Maharashtra,Single Owner,Not specified
+Kia Seltos,Kia,2023,1550000,"Kandivali, Mumbai",Maharashtra,Single Owner,Not specified
+Renault Duster RXL,Renault,2015,300000,Dwarka,South We,Second Owner,Not specified
+Hyundai Santro Magna,Hyundai,2020,325000,"Kochi, Ernakulam",Kerala,Single Owner,Not specified
+Tata Nexon XMS,Tata,2022,725000,"Taliparamba, Kannur",Kerala,Second Owner,Not specified
+Jeep Compass Logitude (O),Jeep,2017,1250000,Bangalore,Karnataka,Second Owner,Not specified
+Maruti Suzuki Alto LX,Maruti,2005,30000,Pune,Maharashtra,Single Owner,Not specified
+Datsun Go Plus T(O),Datsun,2018,291000,"Angamaly, Ernakulam",Kerala,Second Owner,Not specified
+Toyota Glanza S,Toyota,2023,650000,"Miao, Changlang",Arunachal Pradesh,Second Owner,Not specified
+Maruti Suzuki Zen Stelo,Maruti,2011,125000,Meerut,Uttar Pradesh,Single Owner,Not specified
+Hyundai Verna SX (O) Turbo 1.5 Petrol MT,Hyundai,2024,1500000,"Borivali, Mumbai",Maharashtra,Second Owner,petrol
+Audi A3 3.5 tdi S line,Audi,2016,1350000,Lucknow,Uttar Pradesh,Single Owner,Not specified
+Hyundai Creta Sxplus1.6 amt,Hyundai,2018,740000,"Pallavaram, Chengalpattu",Tamil Nadu,Second Owner,Not specified
+Hyundai i20 Sports 1.2 plus dual tone,Hyundai,2020,625000,"Nurpur, Kangra",Himachal Pradesh,Single Owner,Not specified
+Maruti Suzuki Wagon R VXI,Maruti,2014,260000,"Borivali, Mumbai",Maharashtra,Second Owner,Not specified
+Ford Fiesta 1400 EXI,Ford,2008,150000,"Mylapore, Chennai",Tamil Nadu,Single Owner,Not specified
+Toyota Vellfire,Toyota,2023,9700000,Bangalore,Karnataka,Single Owner,Not specified
+Toyota Innova Crysta,Toyota,2022,1850000,"Shaikpet, Hyderabad",Telangana,Single Owner,Not specified
+Audi Q5 Q5 Technology,Audi,2023,5000000,"Devanahalli, Bangalore",Karnataka,Single Owner,Not specified
+Skoda Superb Tsi automatic petrol,Skoda,2012,350000,Kolkata,West Bengal,Single Owner,petrol
+Mahindra XUV700 MX PETROL,Mahindra,2022,1350000,"Dadar, Mumbai",Maharashtra,Single Owner,petrol
+Jeep Compass Diesel 4*4 limited 2.0,Jeep,2018,1000000,"Electronic City, Bangalore",Karnataka,Single Owner,diesel
+Hyundai Elite i20 Elite i20,Hyundai,2018,560000,"Taliparamba, Kannur",Kerala,Single Owner,Not specified
+Maruti Suzuki Dzire ZDI,Maruti,2015,600000,Mumbai,Maharashtra,Second Owner,Not specified
+Tata Nexon Xz plus,Tata,2018,625000,"Yelahanka, Bangalore",Karnataka,Single Owner,Not specified
+Hyundai Verna 1.4 VTVT,Hyundai,2014,325000,Gurgaon,Haryana,Single Owner,Not specified
+Tata Tiago EV XZPLUS,Tata,2024,900000,"Nilambur, Malappuram",Kerala,Single Owner,Not specified
+Hyundai Aura Cng,Hyundai,2025,780000,"Ambattur, Chennai",Tamil Nadu,Second Owner,Not specified
+Mahindra TUV300 T10,Mahindra,2018,555000,Noida,Uttar Pradesh,Single Owner,Not specified
+Jeep Compass Longitude plus,Jeep,2020,1600000,Bangalore,Karnataka,Second Owner,Not specified
+Kia Seltos HTK PLUS D,Kia,2022,1500000,Mumbai,Maharashtra,Second Owner,Not specified
+MG Astor Astor savvy 1.5 CVT,MG,2021,1300000,Indore,Madhya Pradesh,Second Owner,Not specified
+Kia Sonet HTK Plus Turbo 1.0 IMT,Kia,2023,1050000,Bangalore,Karnataka,Second Owner,Not specified
+Jeep Compass Limited(O) 4*4,Jeep,2017,850000,Pune,Maharashtra,Single Owner,Not specified
+Maruti Suzuki Estilo Petrol,Maruti,2008,250000,Trivandrum,Kerala,Single Owner,petrol
+Maruti Suzuki Dzire lxi,Maruti,2023,750000,Hyderabad,Telangana,Single Owner,Not specified
+Maruti Suzuki Wagon R Lxi,Maruti,2009,150000,"Kanjirappally, Kottayam",Kerala,Single Owner,Not specified
+Skoda Laura Skoda fabia 2010 Active TDI,Skoda,2010,180000,Sehore,Madhya Pradesh,Second Owner,Not specified
+Hyundai Creta SCX 1.5 PETROL,Hyundai,2023,1450000,"Palampur, Kangra",Himachal Pradesh,Single Owner,petrol
+Hyundai Venue 1.2 KAPPA MT SX PETROL,Hyundai,2023,980000,Dwarka,South We,Single Owner,petrol
+Tata Altroz SZ s plus,Tata,2024,900000,"Ameerpet, Hyderabad",Telangana,Second Owner,Not specified
+BMW 3-Series Sports Line,BMW,2015,1450000,Bangalore,Karnataka,Single Owner,Not specified
+Tata Hexa 2.2 XM 4x2 | 7 Seater Diesel,Tata,2017,1000000,Bangalore,Karnataka,Single Owner,diesel
+Hyundai i10 Nios Sportz,Hyundai,2021,600000,Coimbatore,Tamil Nadu,Second Owner,Not specified
+Nissan Magnite XV,Nissan,2022,600000,"Tira Sujanpu, Hamirpur",Himachal Pradesh,Second Owner,Not specified
+Maruti Suzuki Eeco CNG 7 seater,Maruti,2020,370000,Muzaffarpur,Bihar,Single Owner,Not specified
+Maruti Suzuki Alto Lxi,Maruti,2014,200000,Hyderabad,Telangana,Second Owner,Not specified
+Honda City ZX,Honda,2006,120000,SaraiAkil,Kau,Single Owner,Not specified
+Hyundai i10 Era,Hyundai,2014,280000,Bangalore,Karnataka,Second Owner,Not specified
+Renault Kiger Rxt petrol amt 1.0,Renault,2023,725000,"Hebbal, Bangalore",Karnataka,Second Owner,petrol
+Mitsubishi Pajero Aniversary special,Mitsubishi,2014,1250000,Pune,Maharashtra,Second Owner,Not specified
+Mahindra  Quanto C4,Mahindra,2013,150000,Coimbatore,Tamil Nadu,Second Owner,Not specified
+Renault Kiger RXT(O),Renault,2024,670000,Preet Vihar,Ea,Single Owner,Not specified
+Mahindra Jeeto CNG 400,Mahindra,2022,400000,Patna,Bihar,Single Owner,Not specified
+Ford Figo TITANIUM DIESEL,Ford,2017,205000,"Sanand, Ahmedabad",Gujarat,Single Owner,diesel
+Maruti Suzuki Baleno Delta,Maruti,2017,345000,Gurgaon,Haryana,Single Owner,Not specified
+MG Hector Plus 1.5 cvt,MG,2022,1100000,"Berhampur, Ganjam",Odisha,Single Owner,Not specified
+Nissan Micra XV Diesel,Nissan,2010,225000,"Whitefield, Bangalore",Karnataka,Single Owner,diesel
+Maruti Suzuki Grand Vitara Sigma Smart Variant,Maruti,2023,1075000,"Zirakpur, Mohali",Punjab,Single Owner,Not specified
+Tata Nexon NEXON EV XZ PLUS,Tata,2021,850000,Pune,Maharashtra,Second Owner,Not specified
+Kia Carens Luxury Plus 7 Seater,Kia,2022,1200000,Noida,Uttar Pradesh,Second Owner,Not specified
+Ford Ecosport Diesel,Ford,2014,220000,Panipat,Haryana,Single Owner,diesel
+Toyota Etios GD,Toyota,2016,520000,Bangalore,Karnataka,Single Owner,Not specified
+Maruti Suzuki Dzire VX 1,Maruti,2022,650000,Theni,Tamil Nadu,Single Owner,Not specified
+Audi A8 3.0 50TDI V6 DIESEL QUATTRO,Audi,2015,2500000,"Sholinganallur, Chennai",Tamil Nadu,Second Owner,diesel
+Aura,Aura,2022,630000,"Bari Brahmana, Jammu",Jammu & Kashmir,Second Owner,Not specified
+Hyundai i20 Asta,Hyundai,2015,400000,New Delhi,Delhi,Single Owner,Not specified
+Skoda Kushaq Anniversary edition,Skoda,2022,1350000,Lucknow,Uttar Pradesh,Second Owner,Not specified
+Audi Q3,Audi,2017,1500000,Gurgaon,Haryana,Single Owner,Not specified
+Tata Nexon 1.5 Revotorque 6 dmt,Tata,2024,1250000,"Karunagappalli, Kollam",Kerala,Single Owner,Not specified
+Hyundai Elite i20,Hyundai,2015,450000,"Uzhavarkarai, Pondicherry",Pondicherry,Second Owner,Not specified
+Ford Figo TITANIUM,Ford,2012,225000,Coimbatore,Tamil Nadu,Single Owner,Not specified
+Toyota Innova G47,Toyota,2016,950000,Faridabad,Haryana,Single Owner,Not specified
+Maruti Suzuki Alto Vxi,Maruti,2015,360000,"Phulwari Sharif, Patna",Bihar,Single Owner,Not specified
+Toyota Innova Crysta 2.4Z MT 7str,Toyota,2016,1400000,Ahmedabad,Gujarat,Single Owner,Not specified
+Audi Q3 Premium,Audi,2015,800000,Bhiwadi,Alwar,Single Owner,Not specified
+"Mahindra  W11,AT",Mahindra,2019,1460000,Madurai,Tamil Nadu,Single Owner,Not specified
+Maruti Suzuki Ciaz ALPHA 1.5 SHVS PETROL,Maruti,2019,625000,Pardi,Val,Single Owner,petrol
+Tata Nexon Xz plus petrol,Tata,2022,740000,Kolkata,West Bengal,Single Owner,petrol
+Hyundai i20 Sports,Hyundai,2012,255000,Bangalore,Karnataka,Single Owner,Not specified
+Hyundai Creta E plus,Hyundai,2015,650000,"Electronic City, Bangalore",Karnataka,Second Owner,Not specified
+Mercedes-Benz E-Class E350 coupe,Mercedes,2011,1600000,"Thrippunithura, Ernakulam",Kerala,Single Owner,Not specified
+BMW 5-Series 520 D luxury line,BMW,2015,1800000,Pimpri-Chinchwad,Maharashtra,Single Owner,Not specified
+Mahindra Scorpio S11,Mahindra,2019,1400000,Baytoo,Barmer,Second Owner,Not specified
+MG Astor Sharp ZS,MG,2023,1051000,Ahmedabad,Gujarat,Single Owner,Not specified
+Maruti Suzuki Baleno Alpha AGS,Maruti,2022,650000,Pune,Maharashtra,Second Owner,Not specified
+Fiat Linea MultiJet Elegance,Fiat,2016,410000,Pondicherry,Pondicherry,Second Owner,Not specified
+Maruti Suzuki Wagon R VXI,Maruti,2013,200000,Bareilly,Uttar Pradesh,Single Owner,Not specified
+Maruti Suzuki Swift Vxi Optional,Maruti,2014,450000,"Saidabad, Hyderabad",Telangana,Single Owner,Not specified
+Mahindra Scorpio S6plus,Mahindra,2016,750000,Sonipat,Haryana,Single Owner,Not specified
+Renault Kiger KIGER RXZ PETROL EASY-R 1.0L,Renault,2022,750000,Kolkata,West Bengal,Second Owner,petrol
+Hyundai Fluidic Verna 4S VTVT S(O),Hyundai,2015,500000,"Indiranagar, Bangalore",Karnataka,Single Owner,Not specified
+Tata Nano,Tata,2011,51000,Pune,Maharashtra,Second Owner,Not specified
+Maruti Suzuki Dzire Tour S CNG,Maruti,2021,670000,"Hubballi, Dharwad",Karnataka,Single Owner,Not specified
+Ford Fiesta 2011,Ford,2011,125000,"Baddi, Solan",Himachal Pradesh,Single Owner,Not specified
+Maruti Suzuki Dzire tour s cng,Maruti,2022,550000,"Danapur, Patna",Bihar,Second Owner,Not specified
+Honda Amaze 1.2 VX CVT AT petrol,Honda,2024,950000,"Nagercoil, Kanyakumari",Tamil Nadu,Single Owner,petrol
+Hyundai Santro Xing,Hyundai,2011,310000,"Electronic City, Bangalore",Karnataka,Second Owner,Not specified
+Maruti Suzuki S-Presso VXI+,Maruti,2022,510000,"Kottarakkara, Kollam",Kerala,Single Owner,Not specified
+Hyundai i10 Grand i10 Sportz 1.2,Hyundai,2016,290000,Noida,Uttar Pradesh,Single Owner,Not specified
+Mercedes-Benz EQ C,Mercedes,2020,5500000,Coimbatore,Tamil Nadu,Single Owner,Not specified
+Tata Nexon XZA Plus Diesel,Tata,2018,610000,Trivandrum,Kerala,Single Owner,diesel
+Hyundai i20 Sportz 1.2 Kappa MT,Hyundai,2023,750000,Bijapur,Karnataka,Single Owner,Not specified
+Chevrolet Sail Hatchback diesel 1.3,Chevrolet,2014,215000,Jammu,Jammu & Kashmir,Single Owner,diesel
+Maruti Suzuki Vitara Brezza Ldi (o),Maruti,2017,460000,Jhajjar,Haryana,Single Owner,Not specified
+Hyundai Santro GLS,Hyundai,2013,150000,Daman,Daman and Diu,Single Owner,Not specified
+Ford Fiesta Titanium+ Diesel,Ford,2014,375000,Tumkur,Karnataka,Single Owner,diesel
+Ford Fiesta Classic titunium,Ford,2014,280000,Surat,Gujarat,Second Owner,Not specified
+Ford Ecosport Trend Ecoboost,Ford,2016,420000,Kolkata,West Bengal,Single Owner,Not specified
+Renault Scala RXZ deisel,Renault,2012,160000,Ahmedabad,Gujarat,Single Owner,Not specified
+Kia Seltos GT7DCTGTX,Kia,2019,850000,Greater Noida,Uttar Pradesh,Single Owner,Not specified
+Renault Triber RXZ,Renault,2024,600000,Kolkata,West Bengal,Second Owner,Not specified
+Renault Duster Rxz dci,Renault,2015,299000,"Siliguri, Darjeeling",West Bengal,Second Owner,Not specified
+Maruti Suzuki Dzire optional,Maruti,2017,350000,Ambala,Haryana,Single Owner,Not specified
+Maruti Suzuki Wagon R,Maruti,2014,250000,"Bally, Howrah",West Bengal,Single Owner,Not specified
+Honda Amaze V CVT 1.2 Ltrs,Honda,2018,510000,Pune,Maharashtra,Second Owner,Not specified
+Skoda Rapid Elegance AT 1.6 MPI,Skoda,2014,375000,Bangalore,Karnataka,Single Owner,Not specified
+Volkswagen Jetta JETTA 2.0 HIGHLINE TDI BSIV,Volkswagen,2013,400000,"Koramangala, Bangalore",Karnataka,Second Owner,Not specified
+Tata Nexon Xz,Tata,2021,800000,Thane,Maharashtra,Single Owner,Not specified
+Hyundai i10 Grand i10,Hyundai,2016,380000,"Haldwani-Kathgodam, Nainital",Utarakhand,Single Owner,Not specified
+Maruti Suzuki Celerio ZXI AMT,Maruti,2016,400000,Kolkata,West Bengal,Single Owner,Not specified
+Maruti Suzuki 800 petrol,Maruti,2005,60000,Hyderabad,Telangana,Single Owner,petrol
+Maruti Suzuki Baleno Zeta petrol,Maruti,2018,515000,"Zirakpur, Mohali",Punjab,Single Owner,petrol
+Maruti Suzuki Dzire LXI,Maruti,2010,150000,Haridwar,Utarakhand,Single Owner,Not specified
+Kia Sonet GTX plus,Kia,2021,1150000,"Muvattupuzha, Ernakulam",Kerala,Single Owner,Not specified
+BMW 3-Series 320d LCI MSport,BMW,2016,1800000,Kolkata,West Bengal,Second Owner,Not specified
+Ford Ecosport Titanium,Ford,2017,400000,New Delhi,Delhi,Single Owner,Not specified
+Tata Altroz XZ+S  1.5RTQ BS6PH2,Tata,2023,650000,Ludhiana,Punjab,Single Owner,Not specified
+Maruti Suzuki Wagon R Lxi cng petrol,Maruti,2017,265000,Mumbai,Maharashtra,Second Owner,petrol
+Renault Captur Platine dual tone,Renault,2019,745000,Navi Mumbai,Maharashtra,Second Owner,Not specified
+Mahindra Bolero Bulero Neo N4,Mahindra,2023,750000,Udham Singh Nagar,Utarakhand,Single Owner,Not specified
+Hyundai Creta Petrol,Hyundai,2023,1100000,Navi Mumbai,Maharashtra,Second Owner,petrol
+Maruti Suzuki 800 Lxi,Maruti,2014,125000,Hyderabad,Telangana,Second Owner,Not specified
+Tata Hexa XE,Tata,2018,400000,Vadodara,Gujarat,Single Owner,Not specified
+Renault Kwid Rxl,Renault,2020,280000,Faridabad,Haryana,Single Owner,Not specified
+Hyundai Aura CNG SX,Hyundai,2022,660000,Mumbai,Maharashtra,Single Owner,Not specified
+Hyundai Verna Sx 1.5 MPI MT,Hyundai,2021,940000,Ahmednagar,Maharashtra,Single Owner,Not specified
+Tata Harrier XZ+ Dark Edition,Tata,2020,1400000,Kottayam,Kerala,Second Owner,Not specified
+Datsun Redi-GO T (o),Datsun,2017,209999,Hyderabad,Telangana,Single Owner,Not specified
+Honda City iv-tech s,Honda,2009,185000,Mumbai,Maharashtra,Single Owner,Not specified
+Nissan Terrano Diesel,Nissan,2016,450000,Gurgaon,Haryana,Single Owner,diesel
+Maruti Suzuki Baleno Delta,Maruti,2019,650000,Bangalore,Karnataka,Second Owner,Not specified
+Chevrolet Tavera Neo 3 LS BS III 7 seater,Chevrolet,2012,375000,"Kottarakkara, Kollam",Kerala,Single Owner,Not specified
+Kia Seltos Imt,Kia,2022,1100000,Preet Vihar,Ea,Second Owner,Not specified
+Maruti Suzuki Wagon R VXi,Maruti,2022,495000,"Vanur, Viluppuram",Tamil Nadu,Single Owner,Not specified
+Hyundai i20 Sports,Hyundai,2015,500000,"Whitefield, Bangalore",Karnataka,Single Owner,Not specified
+Skoda Laura,Skoda,2011,300000,Chittoor,Andhra Pradesh,Single Owner,Not specified
+Mahindra XUV700 Ax7(L)AT,Mahindra,2021,2280000,"Perinthalmanna, Malappuram",Kerala,Single Owner,Not specified
+Tata Tiago Xt cng,Tata,2022,400000,Patna,Bihar,Second Owner,Not specified
+Maruti Suzuki Wagon R Tour h3,Maruti,2024,595000,"Kalyan, Thane",Maharashtra,Single Owner,Not specified
+Kia Seltos Gt line,Kia,2023,2000000,Hyderabad,Telangana,Single Owner,Not specified
+Mahindra Scorpio S10,Mahindra,2016,750000,Kanpur,Uttar Pradesh,Second Owner,Not specified
+Kia Seltos HTX +,Kia,2019,1100000,Cuttack,Odisha,Single Owner,Not specified
+Tata Nexon Xz+,Tata,2019,900000,Bangalore,Karnataka,Single Owner,Not specified
+Hyundai Verna Vtvt,Hyundai,2012,350000,Bangalore,Karnataka,Single Owner,Not specified
+Mahindra TUV300 T8,Mahindra,2016,550000,Perambalur,Tamil Nadu,Second Owner,Not specified
+Hyundai Venue Sx(o),Hyundai,2024,1200000,Pune,Maharashtra,Single Owner,Not specified
+Hyundai Aura sx cng,Hyundai,2023,680000,New Delhi,Delhi,Single Owner,Not specified
+Tata Punch Accomplished Dazzle Petrol MT,Tata,2022,800000,Coimbatore,Tamil Nadu,Single Owner,petrol
+Maruti Suzuki Swift Vxi,Maruti,2020,510000,Vijayawada,Andhra Pradesh,Single Owner,Not specified
+Hyundai i10 Sportz,Hyundai,2018,450000,Senapati,Manipur,Single Owner,Not specified
+Kia Sonet GTX+,Kia,2020,1100000,Bangalore,Karnataka,Single Owner,Not specified
+Honda Amaze 1.2 E MT(I-VTEC),Honda,2016,250000,New Delhi,Delhi,Single Owner,Not specified
+Hyundai Creta EX Petrol,Hyundai,2022,999996,New Delhi,Delhi,Single Owner,petrol
+Hyundai i10 Sports,Hyundai,2016,340000,Ahmedabad,Gujarat,Single Owner,Not specified
+Honda City V Manual Transmission,Honda,2015,450000,Panchkula,Haryana,Second Owner,Not specified
+Renault Kiger Rxl mt,Renault,2021,430000,Hyderabad,Telangana,Single Owner,Not specified
+Hyundai i20 Asta 1.2,Hyundai,2013,250000,Mumbai,Maharashtra,Second Owner,Not specified
+Mahindra XUV700 Ax7 diesel AT luxury pack 7 star,Mahindra,2022,1850000,Gurgaon,Haryana,Second Owner,diesel
+Hyundai i10 MAGNA,Hyundai,2013,225000,Pune,Maharashtra,Second Owner,Not specified
+Toyota Fortuner 3.0 AT,Toyota,2013,1000000,Bangalore,Karnataka,Single Owner,Not specified
+Jeep Compass S o2 D,Jeep,2023,2000000,Haveri,Karnataka,Second Owner,Not specified
+Mahindra Marazzo M8,Mahindra,2019,500000,Kolkata,West Bengal,Single Owner,Not specified
+MG Hector Plus,MG,2023,1600000,Chennai,Tamil Nadu,Single Owner,Not specified
+Tata Harrier Fearless Dark,Tata,2024,2100000,Noida,Uttar Pradesh,Single Owner,Not specified
+Kia Seltos HTX Plus 1.5 Diesel,Kia,2020,1300000,Bangalore,Karnataka,Second Owner,diesel
+Kia Seltos Gravity,Kia,2024,1650000,Pune,Maharashtra,Second Owner,Not specified
+Skoda Rapid Ambition 1.6 TDI CR MT Plus,Skoda,2013,300000,Hyderabad,Telangana,Single Owner,Not specified
+Honda Amaze ID-TECH,Honda,2016,350000,Bareilly,Uttar Pradesh,Single Owner,Not specified
+Hyundai i20 Magna,Hyundai,2011,330000,Bangalore,Karnataka,Single Owner,Not specified
+Mahindra Scorpio Micro hybrid ex,Mahindra,2013,450000,Ujjain,Madhya Pradesh,Single Owner,Not specified
+Maruti Suzuki Ciaz SMART HYBRID DELTA,Maruti,2019,800000,Bangalore,Karnataka,Single Owner,Not specified
+Maruti Suzuki Ciaz vxi,Maruti,2015,400000,Panchkula,Haryana,Single Owner,Not specified
+Mercedes-Benz C-Class C220d Edition C,Mercedes,2018,2300000,Navi Mumbai,Maharashtra,Second Owner,Not specified
+Maruti Suzuki Swift Vdi,Maruti,2013,375000,Guntur,Andhra Pradesh,Single Owner,Not specified
+BMW X1 Sdrive,BMW,2018,1700000,Hyderabad,Telangana,Second Owner,Not specified
+Tata Altroz XZ Plus,Tata,2023,960000,Chennai,Tamil Nadu,Single Owner,Not specified
+Tata Nexon xz 1.2 RTN BS4,Tata,2019,750000,Kanhangad,Ka,Single Owner,Not specified
+Tata Punch Pure rhythm,Tata,2024,600000,Dehradun,Utarakhand,Single Owner,Not specified
+Maruti Suzuki Dzire Tour S CNG,Maruti,2024,850000,Mohali,Punjab,Single Owner,Not specified
+Hyundai i10 Grand sports crdi,Hyundai,2013,275000,Guwahati,Assam,Single Owner,Not specified
+Maruti Suzuki Dzire Vxi,Maruti,2014,350000,Cachar,Assam,Second Owner,Not specified
+Hyundai Santro Gls,Hyundai,2009,125000,Mumbai,Maharashtra,Single Owner,Not specified
+Chevrolet Beat LS,Chevrolet,2012,160000,Hyderabad,Telangana,Second Owner,Not specified
+Maruti Suzuki Wagon R Vxi 1.0,Maruti,2024,60000,Ludhiana,Punjab,Second Owner,Not specified
+Renault Kwid Climber MT 1.0,Renault,2017,208000,Shimla,Himachal Pradesh,Single Owner,Not specified
+Maruti Suzuki Alto K10-VXI,Maruti,2010,175000,Patna,Bihar,Second Owner,Not specified
+Mahindra XUV 3XO AX5 Diesel Auto Shift,Mahindra,2024,1270000,Una,Himachal Pradesh,Single Owner,diesel
+MG Hector Sharp1.5 DCT,MG,2019,1200000,Thane,Maharashtra,Second Owner,Not specified
+Tata Punch AMT,Tata,2023,750000,Mumbai,Maharashtra,Single Owner,Not specified
+Skoda Superb At,Skoda,2015,500000,Dehradun,Utarakhand,Single Owner,Not specified
+Maruti Suzuki Dzire VDI,Maruti,2015,335000,Ghaziabad,Uttar Pradesh,Single Owner,Not specified
+Maruti Suzuki Alto,Maruti,2011,100000,Mahendragarh,Haryana,Second Owner,Not specified
+Mercedes-Benz GLE 300 4matic LBW,Mercedes,2021,8000000,Bangalore,Karnataka,Single Owner,Not specified
+Tata Tiago 1.2 XT revetron Petrol,Tata,2016,395000,Bangalore,Karnataka,Single Owner,petrol
+Renault Duster RXE,Renault,2014,500000,"Aluva, Ernakulam",Kerala,Single Owner,Not specified
+MG Hector Plus 1.5 CVT 6 SEATER,MG,2022,1700000,Mumbai,Maharashtra,Single Owner,Not specified
+Mercedes-Benz E-Class E-250,Mercedes,2016,800000,Pune,Maharashtra,Second Owner,Not specified
+Skoda Superb 1.8 Tsi elegance,Skoda,2015,480000,Shamli,Uttar Pradesh,Single Owner,Not specified
+Tata Manza Aura Safire,Tata,2010,150000,Kanpur,Uttar Pradesh,Single Owner,Not specified
+Hyundai i10 Grand i10,Hyundai,2018,450000,New Delhi,Delhi,Single Owner,Not specified
+Kia Seltos GTX Plus DCT Automatic - Dual Tone,Kia,2024,2050000,Pune,Maharashtra,Single Owner,Not specified
+Maruti Suzuki Dzire VXI,Maruti,2011,150000,New Delhi,Delhi,Single Owner,Not specified
+Hyundai i20 Asta Optional,Hyundai,2021,725000,Yadadri Bhuvanagiri,Telangana,Second Owner,Not specified
+Maruti Suzuki Celerio Zxi Automatic,Maruti,2016,395000,"Kochi, Ernakulam",Kerala,Single Owner,Not specified
+Ford Ecosport 1.5l titanium diesel,Ford,2018,700000,New Delhi,Delhi,Single Owner,diesel
+Renault Kwid 1.0 RXT AMT,Renault,2023,500000,Kolkata,West Bengal,Single Owner,Not specified
+Maruti Suzuki Baleno Delta 1.2,Maruti,2018,525000,New Delhi,Delhi,Second Owner,Not specified
+Maruti Suzuki Alto 800 LXI PETROL CNG,Maruti,2014,225000,Aurangabad,Maharashtra,Single Owner,petrol
+Skoda Kodiaq Style 4x4 2017,Skoda,2017,1700000,Indore,Madhya Pradesh,Single Owner,Not specified
+BMW 3-Series 320d,BMW,2010,800000,Chennai,Tamil Nadu,Second Owner,Not specified
+Mahindra  E2O,Mahindra,2015,150000,Bangalore,Karnataka,Single Owner,Not specified
+Hyundai Venue 1 2 KAPPA MT S,Hyundai,2022,750000,Dehradun,Utarakhand,Single Owner,Not specified
+Hyundai i10 Sport,Hyundai,2015,270000,Surat,Gujarat,Single Owner,Not specified
+Maruti Suzuki Ignis Alpha AMR,Maruti,2022,650000,Pune,Maharashtra,Second Owner,Not specified
+Tata Nexon Xz+,Tata,2019,800000,Peddapalli,Telangana,Second Owner,Not specified
+Hyundai i10 Sportz,Hyundai,2017,320000,New Delhi,Delhi,Single Owner,Not specified
+Maruti Suzuki Dzire Tn73ax9228,Maruti,2021,690000,Chennai,Tamil Nadu,Single Owner,Not specified
+Hyundai i10 Grand i10 sportz,Hyundai,2016,350000,Aligarh,Uttar Pradesh,Single Owner,Not specified
+Mahindra Bolero BS 6,Mahindra,2021,650000,Gandhinagar,Gujarat,Single Owner,Not specified
+Tata Nexon XMS,Tata,2022,890000,Bangalore,Karnataka,Second Owner,Not specified
+Hyundai Verna 1.6 CRDI,Hyundai,2014,300000,New Delhi,Delhi,Single Owner,Not specified
+BMW X5 Xdrive 30d,BMW,2012,1400000,Chennai,Tamil Nadu,Single Owner,Not specified
+Hyundai Verna VTVT SX 1.6,Hyundai,2006,160000,Bangalore,Karnataka,Single Owner,Not specified
+Mahindra KUV100 K8 diesel 6 str,Mahindra,2016,200000,Palghar,Maharashtra,Single Owner,diesel
+Mahindra Marazzo M2,Mahindra,2019,550000,Jhajjar,Haryana,Second Owner,Not specified
+Mahindra Scorpio S4,Mahindra,2016,700000,Dehradun,Utarakhand,Single Owner,Not specified
+Datsun Go Plus T BS IV,Datsun,2015,225000,Hyderabad,Telangana,Single Owner,Not specified
+Honda Amaze,Honda,2023,660000,Lucknow,Uttar Pradesh,Single Owner,Not specified
+Hyundai Verna 1.6 VTVT S + CNG,Hyundai,2017,535000,Lucknow,Uttar Pradesh,Single Owner,Not specified
+Maruti Suzuki Grand Vitara Alpha DT smart hibrid,Maruti,2023,1525000,Gurgaon,Haryana,Single Owner,Not specified
+Maruti Suzuki Swift Vxi,Maruti,2015,400000,Hamirpur,Himachal Pradesh,Single Owner,Not specified
+Hyundai Creta Anniversary Addition,Hyundai,2016,1050000,Hyderabad,Telangana,Single Owner,Not specified
+Kia Seltos Anniversary edition,Kia,2021,1250000,Bangalore,Karnataka,Single Owner,Not specified
+BMW 6-Series Gt,BMW,2023,7000000,Gurgaon,Haryana,Second Owner,Not specified
+Isuzu D-Max V-Cross 4x4,Isuzu,2016,1350000,Shimla,Himachal Pradesh,Single Owner,Not specified
+Audi A4,Audi,2013,800000,Navi Mumbai,Maharashtra,Second Owner,Not specified
+Jeep Compass S,Jeep,2022,2300000,Vadodara,Gujarat,Single Owner,Not specified
+Audi Q3 3.5 TDI Sunroof,Audi,2014,549000,Ahmedabad,Gujarat,Single Owner,Not specified
+Tata Tiago XT,Tata,2024,550000,Ahmedabad,Gujarat,Second Owner,Not specified
+BMW 5-Series 530D,BMW,2011,1500000,Chennai,Tamil Nadu,Single Owner,Not specified
+Tata Tiago XE,Tata,2016,240000,Meerut,Uttar Pradesh,Single Owner,Not specified
+Nissan Kicks XV Premium Diesel BS 4,Nissan,2019,751000,Indore,Madhya Pradesh,Second Owner,diesel
+Jeep Compass 1.4 turbo petrol Automatic,Jeep,2021,1300000,Mumbai,Maharashtra,Second Owner,petrol
+Maruti Suzuki Dzire VXI,Maruti,2011,180000,Jamnagar,Gujarat,Second Owner,Not specified
+Mahindra Scorpio Scorpio N,Mahindra,2025,1850000,New Delhi,Delhi,Single Owner,Not specified
+Skoda Kushaq Ambition 1.0 MT,Skoda,2023,1100000,Meerut,Uttar Pradesh,Second Owner,Not specified
+Maruti Suzuki 800 Alto LXI,Maruti,2015,200000,Lucknow,Uttar Pradesh,Second Owner,Not specified
+Maruti Suzuki Dzire VXI,Maruti,2010,165000,Kolkata,West Bengal,Second Owner,Not specified
+Toyota Corolla G8,Toyota,2015,500000,New Delhi,Delhi,Single Owner,Not specified
+Mahindra XUV 500 W8,Mahindra,2012,350000,Hamirpur,Himachal Pradesh,Single Owner,Not specified
+Tata Punch Creative dt,Tata,2023,700000,Shivpuri,Madhya Pradesh,Second Owner,Not specified
+Mahindra XUV 3XO 5th generation,Mahindra,2024,1050000,Jind,Haryana,Single Owner,Not specified
+Hyundai i10 Sportz,Hyundai,2016,325000,Buldhana,Maharashtra,Single Owner,Not specified
+Jeep Compass Limited plus Diesel,Jeep,2019,1200000,Muzaffarpur,Bihar,Single Owner,diesel
+Mahindra Marazzo M2 7 seater,Mahindra,2018,750000,Bangalore,Karnataka,Second Owner,Not specified
+Honda Jazz,Honda,2022,800000,Hyderabad,Telangana,Single Owner,Not specified
+Hyundai i20 ASTA,Hyundai,2011,200000,Surat,Gujarat,Single Owner,Not specified
+Maruti Suzuki Dzire ZXI Plus AMT (2017-2020),Maruti,2019,550000,Navi Mumbai,Maharashtra,Single Owner,Not specified
+Ford Ecosport Titanium plus 1.5L,Ford,2018,550000,Kolkata,West Bengal,Single Owner,Not specified
+Mahindra XUV 500 W8,Mahindra,2012,500000,"Kalyan, Thane",Maharashtra,Single Owner,Not specified
+Skoda Kushaq 1.5 STYLE 06 AIR BAGS DSG AT,Skoda,2022,1000000,Bhavnagar,Gujarat,Single Owner,Not specified
+Maruti Suzuki Celerio ZXI (O) AMT,Maruti,2020,425000,New Delhi,Delhi,Single Owner,Not specified
+MG Astor Petrol,MG,2022,1000000,Mayurbhanj,Odisha,Second Owner,petrol
+Honda City,Honda,2012,400000,Kolkata,West Bengal,Single Owner,Not specified
+Chevrolet Enjoy LT,Chevrolet,2014,150000,Mumbai,Maharashtra,Second Owner,Not specified
+Skoda Octavia 1.8 turbo,Skoda,2008,145000,Mumbai,Maharashtra,Second Owner,Not specified
+Honda Brio E MT,Honda,2012,185000,Chennai,Tamil Nadu,Single Owner,Not specified
+MG Hector Smart Pro,MG,2023,1700000,Chennai,Tamil Nadu,Single Owner,Not specified
+Hyundai Kona,Hyundai,2019,1200000,Mumbai,Maharashtra,Single Owner,Not specified
+Hyundai Alcazar Platinium,Hyundai,2023,2100000,"Kochi, Ernakulam",Kerala,Single Owner,Not specified
+Hyundai Alcazar Platinum,Hyundai,2022,1450000,Jammu,Jammu & Kashmir,Second Owner,Not specified
+Maruti Suzuki S-Presso Vxi +AGS,Maruti,2020,300000,Aravalli,Gujarat,Single Owner,Not specified
+Mahindra KUV100 K8 mFalcon G80,Mahindra,2016,320000,Chennai,Tamil Nadu,Single Owner,Not specified
+Tata Harrier xt plus dark edition,Tata,2021,1350000,Mohali,Punjab,Single Owner,Not specified
+Renault Duster DSL 110PS RXZ AWD,Renault,2013,300000,Surat,Gujarat,Single Owner,Not specified
+MG Hector Sharp 1.5 DCT petrol,MG,2021,1300000,"Haripad, Alappuzha",Kerala,Single Owner,petrol
+Maruti Suzuki Swift,Maruti,2013,260000,Purba Bardhaman,West Bengal,Single Owner,Not specified
+BMW X1,BMW,2021,3200000,Chennai,Tamil Nadu,Single Owner,Not specified
+Maruti Suzuki Wagon R LXI,Maruti,2009,250000,Jamnagar,Gujarat,Single Owner,Not specified
+Tata Nexon Xm plus s,Tata,2022,825000,Hyderabad,Telangana,Second Owner,Not specified
+Honda Amaze 1.2 S (O)  I- VTEC,Honda,2018,410000,New Delhi,Delhi,Single Owner,Not specified
+Renault Kwid,Renault,2016,210000,Navi Mumbai,Maharashtra,Second Owner,Not specified
+Hyundai Santro,Hyundai,2019,300000,Indore,Madhya Pradesh,Second Owner,Not specified
+Maruti Suzuki Baleno Delta cng,Maruti,2024,825000,Pune,Maharashtra,Second Owner,Not specified
+Hyundai Santro XLS,Hyundai,2010,120000,Dehradun,Utarakhand,Single Owner,Not specified
+Honda Jazz SV,Honda,2018,350000,Gurgaon,Haryana,Single Owner,Not specified
+Honda Brio S MT,Honda,2013,180000,Gwalior,Madhya Pradesh,Single Owner,Not specified
+Honda Elevate ZX MT,Honda,2023,1500000,Bangalore,Karnataka,Single Owner,Not specified
+Maruti Suzuki 800 AC,Maruti,2002,75000,Lucknow,Uttar Pradesh,Single Owner,Not specified
+Volkswagen Taigun Comfortline,Volkswagen,2023,1090000,Jind,Haryana,Single Owner,Not specified
+Mahindra XUV 500 w4 2.2,Mahindra,2017,1100000,Chennai,Tamil Nadu,Single Owner,Not specified
+Honda City 1.5VX ivtec,Honda,2018,650000,Badaun,Uttar Pradesh,Single Owner,Not specified
+Mahindra XUV700 AX7 Luxury Automatic,Mahindra,2021,1500000,Mumbai,Maharashtra,Single Owner,Not specified
+Renault Captur RXT petrol and Cng fitted,Renault,2018,600000,South Goa,Goa,Single Owner,petrol
+Mahindra KUV100 K8 6 STR,Mahindra,2016,325000,Shimoga,Karnataka,Single Owner,Not specified
+Audi A6 2.0 tdi,Audi,2013,750000,Mohali,Punjab,Single Owner,Not specified
+Toyota Innova Innova Crysta 2.8GX,Toyota,2016,1500000,Bangalore,Karnataka,Second Owner,Not specified
+Renault Duster RXZ AWD Diesel,Renault,2019,800000,Hyderabad,Telangana,Second Owner,diesel
+Honda City Automatic IVtec V,Honda,2019,800000,Ahmedabad,Gujarat,Single Owner,Not specified
+BMW 5-Series 525-D,BMW,2012,1100000,Bangalore,Karnataka,Single Owner,Not specified
+Kia Seltos Htx 1.5 Diesel,Kia,2019,1250000,Chennai,Tamil Nadu,Second Owner,diesel
+Hyundai Tucson Platinum 2A petrol,Hyundai,2022,2300000,Hyderabad,Telangana,Single Owner,petrol
+Volkswagen Polo 1.2 highline,Volkswagen,2015,365000,Pune,Maharashtra,Second Owner,Not specified
+Tata Tiago NRG,Tata,2020,500000,Bangalore,Karnataka,Single Owner,Not specified
+Honda Brio SMT (O),Honda,2012,148000,New Delhi,Delhi,Single Owner,Not specified
+Toyota Etios 1.5 G,Toyota,2011,130000,New Delhi,Delhi,Second Owner,Not specified
+Honda Civic ZX MT,Honda,2020,1720000,Bangalore,Karnataka,Single Owner,Not specified
+Honda CRV crv,Honda,2016,950000,Ludhiana,Punjab,Second Owner,Not specified
+Honda City SV MT,Honda,2015,600000,Bangalore,Karnataka,Single Owner,Not specified
+Toyota Innova Diesel,Toyota,2010,400000,Kannur,Kerala,Single Owner,diesel
+Mahindra TUV300 T8,Mahindra,2016,450000,Lucknow,Uttar Pradesh,Single Owner,Not specified
+Maruti Suzuki Dzire Vxi,Maruti,2010,70000,Moradabad,Uttar Pradesh,Single Owner,Not specified
+Tata Tiago EV LR XZ+ TECH LUX FAST CHARGER,Tata,2023,650000,Bardhaman,West Bengal,Single Owner,Not specified
+Maruti Suzuki Ciaz Sigma 1.3 Hybrid diesel MT,Maruti,2018,550000,New Delhi,Delhi,Single Owner,diesel
+Maruti Suzuki Baleno sigma,Maruti,2022,600000,Bangalore,Karnataka,Second Owner,Not specified
+Honda City I-VTEC,Honda,2012,260000,Gurgaon,Haryana,Single Owner,Not specified
+Tata Zest ZEST XM TMRT 90PS,Tata,2016,350000,Noida,Uttar Pradesh,Single Owner,Not specified
+Hyundai Aura 1.2 s manual,Hyundai,2023,666000,New Delhi,Delhi,Single Owner,Not specified
+Maruti Suzuki Swift 2018,Maruti,2018,450000,Noida,Uttar Pradesh,Second Owner,Not specified
+Mahindra Thar LX D Hardtop 4x4 MT,Mahindra,2022,1500000,Hyderabad,Telangana,Second Owner,Not specified
+Hyundai Aura S 1.2 Cng Variant,Hyundai,2021,750000,Sheopur,Madhya Pradesh,Single Owner,Not specified
+Hyundai i10 nois automatic,Hyundai,2020,600000,Palghar,Maharashtra,Single Owner,Not specified
+Hyundai i20 Elite Sportz,Hyundai,2017,500000,Gandhinagar,Gujarat,Single Owner,Not specified
+Maruti Suzuki Ciaz ZDI(O),Maruti,2015,500000,Mohali,Punjab,Single Owner,Not specified
+Audi Q3 2.0 qudro,Audi,2015,900000,Surat,Gujarat,Second Owner,Not specified
+MG Hector Plus Sharp 1.5Turbo dct 6-str,MG,2021,1300000,Gandhinagar,Gujarat,Second Owner,Not specified
+Tata Tiago XZ Plus,Tata,2023,600000,New Delhi,Delhi,Second Owner,Not specified
+Maruti Suzuki Swift vxi 2005 - 2010,Maruti,2009,380000,Chennai,Tamil Nadu,Second Owner,Not specified
+Maruti Suzuki Vitara Brezza Manual,Maruti,2021,950000,Mumbai,Maharashtra,Second Owner,Not specified
+Ford Endeavour 2018,Ford,2018,1600000,Gurgaon,Haryana,Single Owner,Not specified
+Tata Nexon CRTV+ S PAMT BSVI-PH2,Tata,2023,1300000,Hyderabad,Telangana,Second Owner,Not specified
+Maruti Suzuki Ignis Alpha,Maruti,2018,425000,Ambala,Haryana,Single Owner,Not specified
+Kia Seltos GTX+ DCT,Kia,2024,1900000,South Goa,Goa,Second Owner,Not specified
+Tata Safari XZ plus 7str,Tata,2023,2000000,Pondicherry,Pondicherry,Single Owner,Not specified
+Renault Kwid 1.0 RXT SCE Special,Renault,2023,500000,Hyderabad,Telangana,Single Owner,Not specified
+Hyundai Verna SX 1.6 Vtvt,Hyundai,2020,850000,Hyderabad,Telangana,Second Owner,Not specified
+Tata Nexon Xuz,Tata,2020,800000,Mumbai,Maharashtra,Second Owner,Not specified
+Tata Nexon Pure S,Tata,2024,1100000,Bangalore,Karnataka,Second Owner,Not specified
+Tata Indigo ECS LX,Tata,2012,120000,Koderma,Jharkhand,Second Owner,Not specified
+Jaguar F-Pace Diesel,Jaguar,2017,2300000,New Delhi,Delhi,Single Owner,diesel
+BMW X5 30d 7Str,BMW,2016,1900000,Dehradun,Utarakhand,Single Owner,Not specified
+Jeep Compass Sport,Jeep,2019,1300000,Satna,Madhya Pradesh,Second Owner,Not specified
+Maruti Suzuki S-Cross zeta,Maruti,2021,850000,Hyderabad,Telangana,Single Owner,Not specified
+Honda Brio 2011,Honda,2011,75000,Meerut,Uttar Pradesh,Single Owner,Not specified
+Renault Duster 110 ps RxZ diesel,Renault,2013,325000,Ahmedabad,Gujarat,Single Owner,diesel
+Ford Ecosport 1.5 TDCI Titanium,Ford,2013,500000,Nagpur,Maharashtra,Second Owner,Not specified
+Mahindra Jeeto Plus,Mahindra,2023,450000,Jalna,Maharashtra,Single Owner,Not specified
+Tata Tiago Petrol & CNG,Tata,2023,750000,Udham Singh Nagar,Utarakhand,Single Owner,petrol
+Maruti Suzuki Dzire Vxi,Maruti,2022,625000,Jamnagar,Gujarat,Second Owner,Not specified
+Tata Punch Adventure camo,Tata,2023,650000,Bangalore,Karnataka,Single Owner,Not specified
+Maruti Suzuki Alto Alto 800,Maruti,2021,350000,Agra,Uttar Pradesh,Single Owner,Not specified
+Hyundai i10 Nios corporate,Hyundai,2020,500000,Howrah,West Bengal,Second Owner,Not specified
+Force Motors Force One Kargo king,Force,2010,500000,Shivpuri,Madhya Pradesh,Second Owner,Not specified
+Maruti Suzuki Vitara Brezza,Maruti,2018,595000,Sonbhadra,Uttar Pradesh,Single Owner,Not specified
+Mahindra Jeeto Strong,Mahindra,2023,50000,Deoria,Uttar Pradesh,Second Owner,Not specified
+Jeep Compass Sports,Jeep,2021,1650000,Ahmedabad,Gujarat,Second Owner,Not specified
+Maruti Suzuki S-Cross 1.3 Zeta Diesel,Maruti,2016,750000,Bangalore,Karnataka,Single Owner,diesel
+Ford Aspire Ford Aspire New,Ford,2016,250000,Aizawl,Mizoram,Single Owner,Not specified
+Volkswagen Virtus Highline,Volkswagen,2023,1060000,Kullu,Himachal Pradesh,Single Owner,Not specified
+Hyundai i10 Era IRDE,Hyundai,2009,135000,"Cherthala, Alappuzha",Kerala,Second Owner,Not specified
+Toyota Urban Cruiser Hyryder V Hybrid,Toyota,2025,2330000,Dindigul,Tamil Nadu,Second Owner,Not specified
+Mahindra Bolero B4,Mahindra,2022,650000,Bardhaman,West Bengal,Second Owner,Not specified
+Tata Tiago,Tata,2021,435000,Bangalore,Karnataka,Second Owner,Not specified
+Maruti Suzuki Grand Vitara DELTA,Maruti,2022,990000,Pathankot,Punjab,Single Owner,Not specified
+Maruti Suzuki Ertiga VXI,Maruti,2022,1000000,Bangalore,Karnataka,Second Owner,Not specified
+Audi,Audi,2015,2000000,Bangalore,Karnataka,Single Owner,Not specified
+Tata Altroz XZ PLUS S i-turbo dark edition,Tata,2023,800000,Chengalpattu,Tamil Nadu,Single Owner,Not specified
+Honda City Vxi,Honda,2017,500000,Mumbai,Maharashtra,Second Owner,Not specified
+Volkswagen Polo Gt tsi,Volkswagen,2015,540000,"Kochi, Ernakulam",Kerala,Second Owner,Not specified
+Honda Amaze Smt 1.2,Honda,2022,650000,Lucknow,Uttar Pradesh,Single Owner,Not specified
+Maruti Suzuki Baleno Delta,Maruti,2022,750000,"Kottarakkara, Kollam",Kerala,Single Owner,Not specified
+Tata Tiago Xz top model,Tata,2017,450000,Kanpur,Uttar Pradesh,Single Owner,Not specified
+MG ZS exclusive,MG,2001,1600000,Bangalore,Karnataka,Single Owner,Not specified
+BMW 3-Series GT Luxury Line,BMW,2015,800000,New Delhi,Delhi,Single Owner,Not specified
+Hyundai Santro GLS,Hyundai,2011,170000,Thane,Maharashtra,Second Owner,Not specified
+Jeep Compass Limited plus edition 4*4,Jeep,2019,1500000,Gwalior,Madhya Pradesh,Single Owner,Not specified
+Kia Seltos GTX PLUS 1.5  6 AT,Kia,2019,1151000,Panipat,Haryana,Single Owner,Not specified
+Honda City ZX,Honda,2019,1100000,Bangalore,Karnataka,Single Owner,Not specified
+Tata Nexon Xm,Tata,2019,450000,Ahmedabad,Gujarat,Single Owner,Not specified
+Tata Altroz XZA,Tata,2024,700000,Mumbai,Maharashtra,Single Owner,Not specified
+Honda City S,Honda,2011,300000,Bangalore,Karnataka,Single Owner,Not specified
+Mahindra  Bolero pickup,Mahindra,2018,600000,Jammu,Jammu & Kashmir,Single Owner,Not specified
+Volkswagen Tiguan elegance 2.0,Volkswagen,2022,2300000,Dehradun,Utarakhand,Single Owner,Not specified
+Hyundai Eon Era plus,Hyundai,2015,150000,Noida,Uttar Pradesh,Second Owner,Not specified
+Maruti Suzuki 800 Std lll,Maruti,2005,40000,Mohali,Punjab,Single Owner,Not specified
+Hyundai Creta Ex1.5 petrol,Hyundai,2024,1250000,Palghar,Maharashtra,Single Owner,petrol
+Renault Kiger Rxz,Renault,2021,595000,Palghar,Maharashtra,Single Owner,Not specified
+Hyundai Xcent Diesel s abs,Hyundai,2017,250000,Ahmedabad,Gujarat,Single Owner,diesel
+Maruti Suzuki Celerio Petrol,Maruti,2023,630000,Bangalore,Karnataka,Single Owner,petrol
+Maruti Suzuki Dzire VXI AGS,Maruti,2023,735000,Saran,Bihar,Single Owner,Not specified
+Mahindra XUV 500 W8,Mahindra,2015,550000,Jammu,Jammu & Kashmir,Single Owner,Not specified
+Maruti Suzuki Swift VXI,Maruti,2021,600000,Noida,Uttar Pradesh,Second Owner,Not specified
+Maruti Suzuki Zen LX,Maruti,1997,60000,Kolar,Karnataka,Single Owner,Not specified
+Maruti Suzuki Ertiga VXi,Maruti,2025,1100000,New Delhi,Delhi,Single Owner,Not specified
+Honda Amaze 1.2 SMT,Honda,2013,269000,New Delhi,Delhi,Single Owner,Not specified
+Hyundai i10 Magna 1.1,Hyundai,2008,200000,Chengalpattu,Tamil Nadu,Single Owner,Not specified
